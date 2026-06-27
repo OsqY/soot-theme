@@ -1,5 +1,5 @@
 // Build script for the Nothing Zed theme family.
-// Generates themes/nothing.json from tokenized palettes so the 10 theme
+// Generates themes/soot.json from tokenized palettes so the 10 theme
 // entries (5 flagship products x opaque/blurred) stay DRY and maintainable.
 //
 //   node scripts/build.js
@@ -327,28 +327,28 @@ const lightMilk = { appearance: "light", accent: RED, cmf: false, bg: MILK, surf
 const lightOrange = { appearance: "light", accent: ORANGE, cmf: true, bg: "#FAF6F2", surface: "#F2EAE0", elevated: "#F7F0E7", border: "#E0CFB8", borderVariant: "#ECE0CE", text: INK, textMuted: "#6A5A48" };
 
 const baseThemes = [
-  { def: "Nothing Glyph Dark", cfg: darkRed },
-  { def: "Nothing White", cfg: lightWhite },
-  { def: "Nothing Milk", cfg: lightMilk },
-  { def: "CMF Orange Dark", cfg: darkOrange },
-  { def: "CMF Orange Light", cfg: lightOrange },
+  { def: "Soot Glyph", cfg: darkRed },
+  { def: "Soot White", cfg: lightWhite },
+  { def: "Soot Milk", cfg: lightMilk },
+  { def: "Soot Orange Dark", cfg: darkOrange },
+  { def: "Soot Orange Light", cfg: lightOrange },
 ];
 
 const themes = [];
 for (const t of baseThemes) {
   themes.push(define(t.def, { ...t.cfg, blurred: false }));
-  themes.push(define(`${t.def} (Blurred)`, { ...t.cfg, blurred: true }));
+  themes.push(define(`${t.def} Blurred`, { ...t.cfg, blurred: true }));
 }
 
 const family = {
   $schema: "https://zed.dev/schema/themes/v0.2.0.json",
-  name: "Nothing",
+  name: "Soot",
   author: "osqy",
   themes,
 };
 
 const outDir = path.join(__dirname, "..", "themes");
 fs.mkdirSync(outDir, { recursive: true });
-const outFile = path.join(outDir, "nothing.json");
+const outFile = path.join(outDir, "soot.json");
 fs.writeFileSync(outFile, JSON.stringify(family, null, 2) + "\n");
 console.log(`wrote ${outFile} — ${themes.length} themes`);

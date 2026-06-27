@@ -1,10 +1,10 @@
 {
   "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
-  "name": "Nothing",
+  "name": "Soot",
   "author": "osqy",
   "themes": [
     {
-      "name": "Nothing Glyph Dark",
+      "name": "Soot Glyph",
       "appearance": "dark",
       "style": {
         "border": "#3A3A3D",
@@ -431,7 +431,7 @@
       }
     },
     {
-      "name": "Nothing Glyph Dark (Blurred)",
+      "name": "Soot Glyph Blurred",
       "appearance": "dark",
       "style": {
         "border": "#3A3A3D",
@@ -858,7 +858,7 @@
       }
     },
     {
-      "name": "Nothing White",
+      "name": "Soot White",
       "appearance": "light",
       "style": {
         "border": "#C9C9CA",
@@ -1285,7 +1285,7 @@
       }
     },
     {
-      "name": "Nothing White (Blurred)",
+      "name": "Soot White Blurred",
       "appearance": "light",
       "style": {
         "border": "#C9C9CA",
@@ -1712,7 +1712,7 @@
       }
     },
     {
-      "name": "Nothing Milk",
+      "name": "Soot Milk",
       "appearance": "light",
       "style": {
         "border": "#D4CFBF",
@@ -2139,7 +2139,7 @@
       }
     },
     {
-      "name": "Nothing Milk (Blurred)",
+      "name": "Soot Milk Blurred",
       "appearance": "light",
       "style": {
         "border": "#D4CFBF",
@@ -2566,7 +2566,7 @@
       }
     },
     {
-      "name": "CMF Orange Dark",
+      "name": "Soot Orange Dark",
       "appearance": "dark",
       "style": {
         "border": "#4A3A33",
@@ -2993,7 +2993,7 @@
       }
     },
     {
-      "name": "CMF Orange Dark (Blurred)",
+      "name": "Soot Orange Dark Blurred",
       "appearance": "dark",
       "style": {
         "border": "#4A3A33",
@@ -3420,7 +3420,7 @@
       }
     },
     {
-      "name": "CMF Orange Light",
+      "name": "Soot Orange Light",
       "appearance": "light",
       "style": {
         "border": "#E0CFB8",
@@ -3847,7 +3847,7 @@
       }
     },
     {
-      "name": "CMF Orange Light (Blurred)",
+      "name": "Soot Orange Light Blurred",
       "appearance": "light",
       "style": {
         "border": "#E0CFB8",

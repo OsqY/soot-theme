@@ -1,49 +1,50 @@
-# Nothing Theme for Zed
+# Soot Theme for Zed
 
-A theme extension for the [Zed](https://zed.dev) editor inspired by the
-industrial, dot-matrix, monochrome design language of **Nothing Technology**.
+A theme extension for the [Zed](https://zed.dev) editor with a monochrome,
+dot-matrix inspired aesthetic influenced by the industrial design language of
+**Nothing Technology**.
 
-> ⚠️ Fan-made community theme. **Not affiliated with or endorsed by Nothing
-> Technology Limited.** Product/brand names are referenced for design
-> inspiration only. See [`docs/sources.md`](./docs/sources.md).
+> Fan-made community theme. Not affiliated with or endorsed by Nothing
+> Technology Limited. Product descriptions reference design inspiration only.
+> See [`docs/sources.md`](./docs/sources.md).
 
 ## Themes
 
-10 variants in one family, mapping each flagship product to a theme — every one
-available **opaque** (default, safe everywhere) and **blurred** (acrylic/window
-blur pass-through on Windows & macOS; degrades gracefully to opaque on Linux).
+10 variants in one family, each available **opaque** (default, safe everywhere)
+and **blurred** (acrylic/window blur pass-through on Windows & macOS; degrades
+gracefully to opaque on Linux).
 
-| Theme | Appearance | Inspired by | Accent |
-|-------|------------|-------------|--------|
-| **Nothing Glyph Dark** *(default)* | dark | Phone (1) transparent + glyph LEDs | red |
-| Nothing Glyph Dark (Blurred) | dark | as above | red |
-| Nothing White | light | Headphone (1) white | red |
-| Nothing White (Blurred) | light | as above | red |
-| Nothing Milk | light | Phone (2a) Milk warm off-white | red |
-| Nothing Milk (Blurred) | light | as above | red |
-| CMF Orange Dark | dark | CMF Phone (1) Orange | orange |
-| CMF Orange Dark (Blurred) | dark | as above | orange |
-| CMF Orange Light | light | CMF Phone (1) Orange (light) | orange |
-| CMF Orange Light (Blurred) | light | as above | orange |
+| Theme | Appearance | Accent |
+|-------|------------|--------|
+| **Soot Glyph** *(default)* | dark | red |
+| Soot Glyph Blurred | dark | red |
+| Soot White | light | red |
+| Soot White Blurred | light | red |
+| Soot Milk | light | red |
+| Soot Milk Blurred | light | red |
+| Soot Orange Dark | dark | orange |
+| Soot Orange Dark Blurred | dark | orange |
+| Soot Orange Light | light | orange |
+| Soot Orange Light Blurred | light | orange |
 
-`Nothing Glyph Dark` is the highlighted default.
+`Soot Glyph` is the highlighted default.
 
 Full design rationale, palette tokens, and roadmap: [`SPEC.md`](./SPEC.md).
 
 ## Install as a dev extension (local)
 
-1. Zed → command palette → `zed: extensions`.
-2. Click **Install Dev Extension** → select this repository folder.
+1. Zed -> command palette -> `zed: extensions`.
+2. Click **Install Dev Extension** -> select this repository folder.
 3. Open the theme selector: `theme selector: toggle` (`Ctrl-K Ctrl-T`) and pick
-   a `Nothing …` or `CMF …` theme.
+   a `Soot ...` theme.
 4. For verbose logs while iterating: `zed --foreground`.
 
-> Themes are pure JSON — **no Rust/cargo toolchain required** to build/install.
+> Themes are pure JSON -- **no Rust/cargo toolchain required** to build/install.
 
 ## Recommended fonts (optional)
 
-Themes can’t change fonts, but these pair well with the Nothing aesthetic. Add
-to your `~/.config/zed/settings.json`:
+Themes can't change fonts, but these pair well with the monochrome aesthetic.
+Add to your `~/.config/zed/settings.json`:
 
 ```jsonc
 {
@@ -52,12 +53,12 @@ to your `~/.config/zed/settings.json`:
 }
 ```
 
-Sources for fonts are listed in [`docs/sources.md`](./docs/sources.md) — the
+Sources for fonts are listed in [`docs/sources.md`](./docs/sources.md) -- the
 extension does not bundle any fonts.
 
 ## Rebuild the theme file
 
-The committed `themes/nothing.json` is generated; regenerate after palette edits:
+The committed `themes/soot.json` is generated; regenerate after palette edits:
 
 ```bash
 node scripts/build.js
@@ -65,4 +66,4 @@ node scripts/build.js
 
 ## License
 
-MIT — see [`LICENSE`](./LICENSE).
+MIT -- see [`LICENSE`](./LICENSE).

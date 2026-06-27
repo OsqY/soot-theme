@@ -187,24 +187,24 @@ sparse, high-info-density screens rather than a rainbow palette.
 
 ## 5. MVP Theme Family — Locked Inventory
 
-Family name: **`Nothing`** (single family file `themes/nothing.json` holding all
-variants). All **5** flagship themes ship, each mapped to an iconic product, in
-an **opaque** (default, safe everywhere) **and a `blurred`** variant for
-Windows/macOS users who want the acrylic/blur pass-through. The **primary
-highlighted theme is `Nothing Glyph Dark`** (Phone (1) glyph).
+Family name: **`Soot`** (single family file `themes/soot.json` holding all
+variants). All **5** flagship themes ship, each available in **opaque**
+(default, safe everywhere) **and `blurred`** (acrylic/window blur pass-through
+on Windows & macOS; degrades gracefully to opaque on Linux). The **primary
+highlighted theme is `Soot Glyph`**.
 
-| # | Theme name | appearance | Inspired by | Accent | bg.appearance |
-|---|------------|------------|-------------|--------|---------------|
-| 1 | `Nothing Glyph Dark` | dark | Phone (1) transparent + glyph LEDs | red `#E10F1C` | opaque |
-| 1b | `Nothing Glyph Dark (Blurred)` | dark | as above | red | blurred |
-| 2 | `Nothing White` | light | Headphone (1) white | red | opaque |
-| 2b | `Nothing White (Blurred)` | light | as above | red | blurred |
-| 3 | `Nothing Milk` | light | Phone (2a) Milk / warm off-white | red | opaque |
-| 3b | `Nothing Milk (Blurred)` | light | as above | red | blurred |
-| 4 | `CMF Orange Dark` | dark | CMF Phone (1) Orange | orange `#FF6A00` | opaque |
-| 4b | `CMF Orange Dark (Blurred)` | dark | as above | orange | blurred |
-| 5 | `CMF Orange Light` | light | CMF Phone (1) Orange (light side) | orange | opaque |
-| 5b | `CMF Orange Light (Blurred)` | light | as above | orange | blurred |
+| # | Theme name | appearance | Accent | bg.appearance |
+|---|------------|------------|--------|---------------|
+| 1 | `Soot Glyph` | dark | red `#E10F1C` | opaque |
+| 1b | `Soot Glyph Blurred` | dark | red | blurred |
+| 2 | `Soot White` | light | red | opaque |
+| 2b | `Soot White Blurred` | light | red | blurred |
+| 3 | `Soot Milk` | light | red | opaque |
+| 3b | `Soot Milk Blurred` | light | red | blurred |
+| 4 | `Soot Orange Dark` | dark | orange `#FF6A00` | opaque |
+| 4b | `Soot Orange Dark Blurred` | dark | orange | blurred |
+| 5 | `Soot Orange Light` | light | orange | opaque |
+| 5b | `Soot Orange Light Blurred` | light | orange | blurred |
 
 > 10 theme entries in one family. Blurred variants are identical except
 > `background.appearance: "blurred"` and slightly translucent backgrounds so
@@ -261,12 +261,12 @@ add submodule + `extensions.toml` entry, open PR with screenshots.
 
 | Q | Decision |
 |---|----------|
-| Q1 Identity | `id = "nothing-theme"`, family `name = "Nothing"`, repo `nothing-theme` |
+| Q1 Identity | `id = "soot-theme"`, family `name = "Soot"`, repo `soot-theme`. Renamed from `nothing-theme` to avoid trademark confusion risk. |
 | Q2 Author | `osqy <oscarjosehpc@gmail.com>` |
 | Q3 License | MIT |
 | Q4 MVP themes | All 5 flagship themes |
 | Q5 Accent red | `#E10F1C` (no reference available; used as proposed) |
-| Q6 Primary | `Nothing Glyph Dark` highlighted as default in README/screenshots |
+| Q6 Primary | `Soot Glyph` highlighted as default in README/screenshots |
 | Q7 Transparency | Opaque default (all themes) **+ blurred variants for Windows** |
 | Q8 Fonts | README includes an Inter (UI) + Lettera Mono (editor) `settings.json` snippet |
 | Q9 Publish | Yes — publish to the Zed extension registry (public GitHub repo + PR to `zed-industries/extensions`) |
